@@ -1,10 +1,9 @@
 # CMPUT404-group-project
 
-###How to run:
+### How to run:
 
-from root:
+First time setup: (from root)
 
-First time setup:
 ```
 virtualenv venv --python=python3
 source venv/bin/activate
@@ -14,7 +13,9 @@ npm install
 cd ../backend
 ./manage.py migrate
 ``` 
-to install requirements, front end packages
+to install requirements, front end packages 
+
+<br />
 
 ```
 cd backend
@@ -24,7 +25,7 @@ npm run start
 ``` 
 to run front and backend server 
 
-go to http://127.0.0.1:8000/ for the front end
+go to http://127.0.0.1:8000/ for the front end (not the one with port 3000)
 
 
 
