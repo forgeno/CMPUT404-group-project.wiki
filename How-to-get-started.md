@@ -20,10 +20,13 @@ to install requirements, front end packages
 ```
 cd backend
 ./manage.py runserver
-cd frontend
+```
+
+```
+cd frontend 
 npm run start
 ``` 
-to run front and backend server 
+to run front and backend server on seperate terminals if you dont want to run it forever
 
 go to http://127.0.0.1:8000/ for the front end (not the one with port 3000)
 
