@@ -6,5 +6,6 @@ https://www.django-rest-framework.org/api-guide/testing/
 https://simpleisbetterthancomplex.com/tutorial/2016/07/22/how-to-extend-django-user-model.html
 * python code style check: pycodestyle --first view/*.py
 * more django: https://www.django-rest-framework.org/api-guide/views/
-http://www.cdrf.co/
-https://www.django-rest-framework.org/api-guide/views/
+*http://www.cdrf.co/
+*https://www.django-rest-framework.org/api-guide/views/
+* Redux tutorial and it helps our app: https://www.valentinog.com/blog/redux/
