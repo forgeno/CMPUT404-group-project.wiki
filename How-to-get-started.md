@@ -30,5 +30,16 @@ to run front and backend server on seperate terminals if you dont want to run it
 
 go to http://127.0.0.1:8000/ for the front end (not the one with port 3000)
 
+shortcut to create a user (not a superuser)
+
+```
+curl --request POST \
+--url http://localhost:8000/api/auth/register/ \
+--header 'content-type: application/json' \
+--data '{
+  "username": "test1",
+  "password": "test1"
+}'
+```
 
 
