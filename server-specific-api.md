@@ -20,7 +20,7 @@ request: POST
 response: 200 OK
 
 ```
-{Create Post Success}
+{"Create Post Success"}
 ```
 
 response: 400
