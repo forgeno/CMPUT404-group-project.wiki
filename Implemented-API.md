@@ -1,4 +1,14 @@
-### These are end points local to our server, public ones are [here](https://github.com/forgeno/CMPUT404-group-project/blob/master/example-article.json)
+public endpoints documentations are [here](https://github.com/forgeno/CMPUT404-group-project/blob/master/example-article.json)
+
+currently implemented:
+
+* GET http://service/posts (all posts marked as public on the server)
+
+* GET http://service/author/<authorid>/friends/
+
+* GET http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e
+
+### These are end points local to our server
 
 * /api/categories/
 
@@ -15,6 +25,7 @@ response: 200 OK
 
 * /api/posts/
 
+（comments, paging is not implemented yet）
 request: POST
 
 response: 200 OK
