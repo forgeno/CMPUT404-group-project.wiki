@@ -2,15 +2,74 @@ public endpoints documentations are [here](https://github.com/forgeno/CMPUT404-g
 
 currently implemented:
 
-* GET `http://service/posts` (all posts marked as public on the server)
+* GET `/api/posts` (all posts marked as public on the server)
 
-* GET `http://service/author/<authorid>/friends/`
+* GET `/api/author/<authorid>/friends/` (list of friends' author id of <authorid>)
 
-* GET `http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e`
+* GET `/api/author/<authorid>` (author profile of <authorid>)
+
+* POST `/api/friendrequest` (send a friend frequest)
 
 ### These are end points local to our server
 
-* /api/categories/
+* `/api/auth/register/`
+
+request: POST
+
+input:
+
+```
+{
+        "username": "test_username",
+        "password": "test_pw",
+        "displayName": "test_displayname",
+        "github": "https://github.com/forgeno/", #optional
+        "bio": "some bio", #optional
+        "firstName": "first-name", #optional
+        "lastName": "last-name", #optional
+        "email": "aa@gmail.com" #optional
+}
+```
+
+response: 200 OK
+
+```
+{"Register success"}
+```
+
+response: 400
+
+```
+{"Register failed"}
+```
+
+* `/api/auth/login/`
+
+
+request: POST
+
+input:
+
+```
+{
+        "username": "test_username",
+        "password": "test_pw"
+}
+```
+
+response: 200 OK
+
+```
+{"http://127.0.0.1:5454/8d919f29c12e8f97bcbbd34cc908f19ab9496989"}
+```
+
+response: 400
+
+```
+{"SOME_ERROR_MESSAGE"}
+```
+
+* `/api/categories/`
 
 request: GET
 
@@ -23,10 +82,39 @@ response: 200 OK
 ]
 ```
 
-* /api/posts/
+***
+
+
+* `/api/posts/`
 
 （comments, paging is not implemented yet）
+
 request: POST
+
+input:
+
+```
+{"title": "A post title about a post about web dev",
+                   "source": "http://lastplaceigotthisfrom.com/posts/yyyyy",
+                   "origin": "http://whereitcamefrom.com/posts/zzzzz",
+                   "description": "This post discusses stuff -- brief",
+                   "contentType": "text/plain",
+                   "content": "public_post content",
+                   "author": {
+                       "id": "http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+                       "host": "http://127.0.0.1:5454/",
+                       "displayName": "Lara Croft",
+                       "url": "http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+                       "github": "http://github.com/laracroft"
+                   },
+                   "categories": ["test_category_1", "test_category_2"],
+                   "published": "2015-03-09T13:07:04+00:00",
+                   "id": "de305d54-75b4-431b-adb2-eb6b9e546013",
+                   "visibility": "PUBLIC",
+                   "visibleTo": [],
+                   "unlisted": False
+}
+```
 
 response: 200 OK
 
@@ -39,7 +127,49 @@ response: 400
 ```
 {"SOME_FIELD":["SOME_ERROR_MESSAGE"]}
 ```
-* /api/unfriend/
+
+* `/api/posts/<POST_ID>`
+
+request: PUT
+
+input:
+
+```
+same as post request
+```
+
+response: 200 OK
+
+```
+{"Success: Successfully updated the post"}
+```
+
+response: 400
+
+```
+{"SOME_ERROR_MESSAGE"}
+```
+
+
+* `/api/posts/<POST_ID>`
+
+request: DELETE
+
+response: 200 OK
+
+```
+{"Delete Post Success"}
+```
+
+response: 400
+
+```
+{"SOME_ERROR_MESSAGE"}
+```
+
+***
+
+* `/api/unfriend/`
 
 request: POST
 
@@ -74,6 +204,29 @@ response: 400
 ```
 {"Unfriend Request Fail"}
 ```
+
+* `/api/followers/<authorid>`
+
+request: GET
+
+response: 200 OK
+
+```
+{
+            "query": "followers",
+            "authors": [
+                "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+                "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281"
+            ]
+}
+```
+
+response: 400
+
+```
+{"SOME_ERROR_MESSAGE"}
+```
+
 
 
 
