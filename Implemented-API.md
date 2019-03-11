@@ -2,11 +2,11 @@ public endpoints documentations are [here](https://github.com/forgeno/CMPUT404-g
 
 currently implemented:
 
-* GET http://service/posts (all posts marked as public on the server)
+* GET `http://service/posts` (all posts marked as public on the server)
 
-* GET http://service/author/<authorid>/friends/
+* GET `http://service/author/<authorid>/friends/`
 
-* GET http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e
+* GET `http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e`
 
 ### These are end points local to our server
 
