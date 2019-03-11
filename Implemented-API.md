@@ -43,6 +43,8 @@ response: 400
 {"Register failed"}
 ```
 
+***
+
 * `/api/auth/login/`
 
 
@@ -68,6 +70,8 @@ response: 400
 ```
 {"SOME_ERROR_MESSAGE"}
 ```
+
+***
 
 * `/api/categories/`
 
