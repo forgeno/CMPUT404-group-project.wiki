@@ -230,8 +230,45 @@ response: 400
 ```
 {"SOME_ERROR_MESSAGE"}
 ```
+/api/author/<authorid>
 
-
+Response: 200 OK
+```
+{
+            'id': 'http://127.0.0.1:5454/author/{}'.format(self.authorProfile.id), 
+            'host': self.authorProfile.host, 
+            'displayName': self.authorProfile.displayName, 
+            'url': 'http://127.0.0.1:5454/author/{}'.format(self.authorProfile.id),
+            'github': self.authorProfile.github, 
+            'firstName': self.authorProfile.firstName, 
+            'lastName': self.authorProfile.lastName, 
+            'email': self.authorProfile.email, 
+            'bio': self.authorProfile.bio, 
+            'friends': [
+            {
+                'id': 'http://127.0.0.1:5454/author/{}'.format(self.authorProfile2.id), 
+                'host': self.authorProfile2.host, 
+                'displayName': self.authorProfile2.displayName, 
+                'url': 'http://127.0.0.1:5454/author/{}'.format(self.authorProfile2.id),
+                'github': self.authorProfile2.github, 
+                'firstName': self.authorProfile2.firstName, 
+                'lastName': self.authorProfile2.lastName, 
+                'email': self.authorProfile2.email, 
+                'bio': self.authorProfile2.bio, 
+                }, 
+            {
+                'id': 'http://127.0.0.1:5454/author/{}'.format(self.authorProfile4.id), 
+                'host': self.authorProfile4.host, 
+                'displayName': self.authorProfile4.displayName, 
+                'url': 'http://127.0.0.1:5454/author/{}'.format(self.authorProfile4.id), 
+                'github': self.authorProfile4.github, 
+                'firstName': self.authorProfile4.firstName, 
+                'lastName': self.authorProfile4.lastName, 
+                'email': self.authorProfile4.email, 
+                'bio': self.authorProfile4.bio, 
+            }]
+        }
+```
 
 
 
