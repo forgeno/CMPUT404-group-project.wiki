@@ -1,4 +1,3 @@
-public endpoints documentations are [here](https://github.com/forgeno/CMPUT404-group-project/blob/master/example-article.json)
 
 Note:
 
@@ -8,7 +7,9 @@ All endpoints require HTTP Basic Auth except `/api/auth/login/` and `/api/auth/r
 
 `<authorid>` is a uuid4 id
 
-currently implemented:
+## Currently implemented:
+
+### end points from [example-article.json](https://github.com/forgeno/CMPUT404-group-project/blob/master/example-article.json)
 
 * GET `/api/posts` (all posts marked as public on the server)
 
@@ -20,7 +21,7 @@ currently implemented:
 
 * POST `/api/friendrequest` (send a friend frequest)
 
-### These are end points local to our server
+### end points local to our server
 
 * `/api/auth/register/` 
 
@@ -208,6 +209,8 @@ response: 400
 {"Unfriend Request Fail"}
 ```
 
+***
+
 * `/api/followers/<authorid>`
 
 request: GET
@@ -240,7 +243,7 @@ response: 400
 ```
 {"SOME_ERROR_MESSAGE"}
 ```
-/api/author/<authorid>
+* /api/author/<authorid>
 
 Response: 200 OK
 ```
