@@ -13,6 +13,8 @@ All endpoints require HTTP Basic Auth except `/api/auth/login/` and `/api/auth/r
 
 * GET `/api/posts` (all posts marked as public on the server)
 
+* GET `/posts/<postid>` (access to a single post with id = <postid>)
+
 * GET `/api/author/<authorid>/friends/` (list of friends' author id of <authorid>)
 
 * GET `/api/author/<authorid>` (author profile of <authorid>)
