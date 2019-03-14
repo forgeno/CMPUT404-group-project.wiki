@@ -72,7 +72,7 @@ input:
 response: 200 OK
 
 ```
-{"http://127.0.0.1:5454/8d919f29c12e8f97bcbbd34cc908f19ab9496989"}
+{"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013"}
 ```
 
 response: 400
