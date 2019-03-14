@@ -1,5 +1,10 @@
 public endpoints documentations are [here](https://github.com/forgeno/CMPUT404-group-project/blob/master/example-article.json)
 
+Note:
+All endpoints require HTTP Basic Auth except `/api/auth/login/` and `/api/auth/register/`
+<postid> is a uuid4 id
+<authorid> is a uuid4 id
+
 currently implemented:
 
 * GET `/api/posts` (all posts marked as public on the server)
@@ -8,11 +13,13 @@ currently implemented:
 
 * GET `/api/author/<authorid>` (author profile of <authorid>)
 
+* GET `/api/author/<authorid>/posts/` (all posts made by <authorid> visible to the currently authenticated user)
+
 * POST `/api/friendrequest` (send a friend frequest)
 
 ### These are end points local to our server
 
-* `/api/auth/register/`
+* `/api/auth/register/` 
 
 request: POST
 
@@ -98,25 +105,14 @@ request: POST
 input:
 
 ```
-{"title": "A post title about a post about web dev",
-                   "source": "http://lastplaceigotthisfrom.com/posts/yyyyy",
-                   "origin": "http://whereitcamefrom.com/posts/zzzzz",
-                   "description": "This post discusses stuff -- brief",
-                   "contentType": "text/plain",
-                   "content": "public_post content",
-                   "author": {
-                       "id": "http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-                       "host": "http://127.0.0.1:5454/",
-                       "displayName": "Lara Croft",
-                       "url": "http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-                       "github": "http://github.com/laracroft"
-                   },
-                   "categories": ["test_category_1", "test_category_2"],
-                   "published": "2015-03-09T13:07:04+00:00",
-                   "id": "de305d54-75b4-431b-adb2-eb6b9e546013",
-                   "visibility": "PUBLIC",
-                   "visibleTo": [],
-                   "unlisted": False
+{
+    "title": "A post title about a post about web dev",
+    "description": "This post discusses stuff -- brief",
+    "contentType": "text/plain",
+    "content": "public_post content",
+    "visibility": "PUBLIC",
+    "visibleTo": [],
+    "unlisted": False
 }
 ```
 
@@ -132,7 +128,7 @@ response: 400
 {"SOME_FIELD":["SOME_ERROR_MESSAGE"]}
 ```
 
-* `/api/posts/<POST_ID>`
+* `/api/posts/<postid>`
 
 request: PUT
 
@@ -155,7 +151,7 @@ response: 400
 ```
 
 
-* `/api/posts/<POST_ID>`
+* `/api/posts/<postid>`
 
 request: DELETE
 
@@ -173,7 +169,7 @@ response: 400
 
 ***
 
-* `/api/unfriend/`
+* `/api/unfollow/`
 
 request: POST
 
@@ -181,7 +177,7 @@ input:
 
 ```
 {
-        "query": "unfriend",
+        "query": "unfollow",
         "author": {
             "id": "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
             "host": "http://127.0.0.1:5454/",
@@ -215,12 +211,23 @@ request: GET
 
 response: 200 OK
 
+each object inside authors is a object of the author's profile without friends
 ```
 {
             "query": "followers",
             "authors": [
-                "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
-                "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281"
+                {
+                    "id": "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+                    "host": "http://127.0.0.1:5454/",
+                    "displayName": "Greg Johnson",
+                    "url": "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+                }，
+                {
+                    "id": "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281",
+                    "host": "http://127.0.0.1:5454/",
+                    "displayName": "Greg Johnson 2",
+                    "url": "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281",
+                }
             ]
 }
 ```
