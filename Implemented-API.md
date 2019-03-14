@@ -1,9 +1,12 @@
 public endpoints documentations are [here](https://github.com/forgeno/CMPUT404-group-project/blob/master/example-article.json)
 
 Note:
+
 All endpoints require HTTP Basic Auth except `/api/auth/login/` and `/api/auth/register/`
-<postid> is a uuid4 id
-<authorid> is a uuid4 id
+
+`<postid>` is a uuid4 id
+
+`<authorid>` is a uuid4 id
 
 currently implemented:
 
