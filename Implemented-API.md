@@ -285,5 +285,48 @@ Response: 200 OK
         }
 ```
 
+* /api/author/<authorid>/posts/
+
+Response: 200 OK
+```
+example /api/author/de305d54-75b4-431b-adb2-eb6b9e54601/posts/
+
+{
+            'id': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54601', 
+            'host': 'http://127.0.0.1:5454/', 
+            'displayName': 'Lara Croft', 
+            'url': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54601',
+            'github': 'http://github.com/lara_Croft', 
+            'firstName': 'Lara', 
+            'lastName': 'Croft', 
+            'email': 'croft@cfort.com', 
+            'bio': 'TDD FOR LYFE', 
+            'friends': [
+            {
+                'id': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54603', 
+                'host': 'http://127.0.0.1:5454/', 
+                'displayName': 'LaraCroft2', 
+                'url': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54603'),
+                'github': 'http:github.com/laracroft2', 
+                'firstName': 'Lara', 
+                'lastName': 'Croft2', 
+                'email': 'croft4life@l.com', 
+                'bio': 'I h8 TDD', 
+                }, 
+            {
+                'id': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54605', 
+                'host': 'http://127.0.0.1:5454/', 
+                'displayName': 'Display Me', 
+                'url': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54605', 
+                'github': 'http://github.com/displayme', 
+                'firstName': 'display', 
+                'lastName': 'me', 
+                'email': 'displayme@displayme.com', 
+                'bio': 'disaply me', 
+            }]
+        }
+```
+
+
 
 
