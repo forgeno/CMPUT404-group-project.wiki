@@ -247,6 +247,8 @@ response: 400
 ```
 * /api/author/<authorid>
 
+request: GET
+
 Response: 200 OK
 ```
 {
