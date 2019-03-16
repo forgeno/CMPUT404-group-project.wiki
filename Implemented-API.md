@@ -1,7 +1,7 @@
 
 Note:
 
-All endpoints require HTTP Basic Auth except `/api/auth/login/` and `/api/auth/register/`
+All endpoints require HTTP Basic Auth except `/api/auth/login/` and `/api/auth/register/` 
 
 `<postid>` is a uuid4 id
 
@@ -25,6 +25,7 @@ All endpoints require HTTP Basic Auth except `/api/auth/login/` and `/api/auth/r
 
 ### end points local to our server
 
+End point to send a post request to register
 * `/api/auth/register/` 
 
 request: POST
@@ -57,6 +58,7 @@ response: 400
 ```
 
 ***
+Endpoint for sending a POST request to login to the application.
 
 * `/api/auth/login/`
 
@@ -85,7 +87,8 @@ response: 400
 ```
 
 ***
-
+Endpoint for getting categories
+Returns categories 
 * `/api/categories/`
 
 request: GET
@@ -103,7 +106,8 @@ response: 200 OK
 
 
 * `/api/posts/`
-
+<b>
+Endpoint for retrieving a list of posts. The POST request sends a request to add a new post object into the DB
 （comments, paging is not implemented yet）
 
 request: POST
@@ -288,6 +292,11 @@ Response: 200 OK
 ```
 
 * /api/author/<authorid>/posts/
+
+
+Endpoint for retrieving a list of posts for a specific author. The arguments it takes is an authorid and it returns
+a list of post objects that were made by that specific author.
+
 
 Response: 200 OK
 ```
