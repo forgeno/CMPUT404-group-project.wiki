@@ -77,7 +77,10 @@ input:
 response: 200 OK
 
 ```
-{"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013"}
+{
+   authorId: "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+   displayName: "SOME_DISPLAY_NAME"
+}
 ```
 
 response: 400
