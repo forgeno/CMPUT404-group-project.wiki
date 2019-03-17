@@ -273,10 +273,13 @@ input:
 ```
 
 Response: 200 OK
+
 ```
 {"Success: Successfully updated profile"}
+```
 
 Response: 400 
+
 ```
 {SOME_ERROR_MESSAGE}
 ```
