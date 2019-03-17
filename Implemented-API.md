@@ -254,46 +254,31 @@ response: 400
 ```
 {"SOME_ERROR_MESSAGE"}
 ```
-* /api/author/<authorid>
 
-request: GET
+* `/api/author/<authorid>`
+
+request: POST
+
+input:
+
+```
+{
+            "displayName": "updating display name",
+            "github": "http://www.github.com/updated_in_test",
+            "bio": "updating bio",
+            "firstName": "updating first name",
+            "lastName": "updating last name",
+            "email": "TDD4lyfe@unittest.com"
+}
+```
 
 Response: 200 OK
 ```
-{
-            'id': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54601', 
-            'host': 'http://127.0.0.1:5454/', 
-            'displayName': 'Lara Croft', 
-            'url': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54601',
-            'github': 'http://github.com/lara_Croft', 
-            'firstName': 'Lara', 
-            'lastName': 'Croft', 
-            'email': 'croft@cfort.com', 
-            'bio': 'TDD FOR LYFE', 
-            'friends': [
-            {
-                'id': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54603', 
-                'host': 'http://127.0.0.1:5454/', 
-                'displayName': 'LaraCroft2', 
-                'url': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54603'),
-                'github': 'http:github.com/laracroft2', 
-                'firstName': 'Lara', 
-                'lastName': 'Croft2', 
-                'email': 'croft4life@l.com', 
-                'bio': 'I h8 TDD', 
-                }, 
-            {
-                'id': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54605', 
-                'host': 'http://127.0.0.1:5454/', 
-                'displayName': 'Display Me', 
-                'url': 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e54605', 
-                'github': 'http://github.com/displayme', 
-                'firstName': 'display', 
-                'lastName': 'me', 
-                'email': 'displayme@displayme.com', 
-                'bio': 'disaply me', 
-            }]
-        }
+{"Success: Successfully updated profile"}
+
+Response: 400 
+```
+{SOME_ERROR_MESSAGE}
 ```
 
 
