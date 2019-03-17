@@ -109,11 +109,9 @@ response: 200 OK
 
 ***
 
+Endpoint for creating a post（comments is not implemented yet）
 
 * `/api/posts/`
-<b>
-Endpoint for retrieving a list of posts. The POST request sends a request to add a new post object into the DB
-（comments, paging is not implemented yet）
 
 request: POST
 
@@ -145,6 +143,8 @@ response: 400
 
 * `/api/posts/<postid>`
 
+Endpoint for updating a post
+
 request: PUT
 
 input:
@@ -165,6 +165,7 @@ response: 400
 {"SOME_ERROR_MESSAGE"}
 ```
 
+Endpoint for deleting a post
 
 * `/api/posts/<postid>`
 
@@ -183,6 +184,8 @@ response: 400
 ```
 
 ***
+
+Endpoint for "author" to unfriend "friend", "friend" would still be following "author"
 
 * `/api/unfollow/`
 
@@ -222,6 +225,8 @@ response: 400
 
 ***
 
+Endpoint to get list of authors `<authorid>` is following
+
 * `/api/followers/<authorid>`
 
 request: GET
@@ -254,6 +259,8 @@ response: 400
 ```
 {"SOME_ERROR_MESSAGE"}
 ```
+
+Endpoint for updating author profile of `<authorid>`
 
 * `/api/author/<authorid>`
 
