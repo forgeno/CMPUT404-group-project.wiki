@@ -225,7 +225,7 @@ response: 400
 
 ***
 
-Endpoint to get list of authors `<authorid>` is following
+Endpoint to get list of authors `<authorid>` is being followed by
 
 * `/api/followers/<authorid>`
 
