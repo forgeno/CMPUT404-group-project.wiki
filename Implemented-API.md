@@ -225,7 +225,7 @@ response: 400
 
 ***
 
-Endpoint to get list of authors `<authorid>` is being followed by
+Endpoint to get list of authors `<authorid>` is being followed by (friend request to `<authorId>`)
 
 * `/api/followers/<authorid>`
 
