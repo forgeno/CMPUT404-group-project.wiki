@@ -1,6 +1,6 @@
 # CMPUT404-group-project
 
-### How to run (DEV):
+### How to run:
 
 First time setup: (from root)
 
@@ -26,7 +26,20 @@ cd backend
 cd frontend 
 npm run start
 ``` 
-frontend server: http://127.0.0.1:3000/
+to run front and backend server on seperate terminals if you dont want to run it forever
 
-backend server: http://127.0.0.1:8000/
+go to http://127.0.0.1:8000/ for the front end (not the one with port 3000)
+
+shortcut to create a user (not a superuser)
+
+```
+curl --request POST \
+--url http://localhost:8000/api/auth/register/ \
+--header 'content-type: application/json' \
+--data '{
+  "username": "test1",
+  "password": "test1"
+}'
+```
+
 
