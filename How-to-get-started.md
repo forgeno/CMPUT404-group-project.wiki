@@ -37,8 +37,15 @@ curl --request POST \
 --url http://localhost:8000/api/auth/register/ \
 --header 'content-type: application/json' \
 --data '{
-  "username": "test1",
-  "password": "test1"
+  "username": "test5",
+  "password": "test5",
+  "displayName": "test5",
+  "github": "test5",
+  "bio": "bio",
+  "firstName": "first-name",
+  "lastName": "last-name",
+  "email": "email",
+  "isValid": true
 }'
 ```
 
