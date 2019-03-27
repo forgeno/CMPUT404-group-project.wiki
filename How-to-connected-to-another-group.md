@@ -1,0 +1,8 @@
+1. Login to back end admin page
+2. Create a `User` with the username, password you expect the other group to use
+3. Create a `Server User` with:
+* User: the `User` you just created
+* Host: the host of the other group (make sure it ends with a /)
+* Prefix: prefix for their endpoint eg: //127.0.0.1:8000/api/post, put "api/" (make sure it ends with a /)
+* Send username: the username the other group gives you
+* Send password: the password the other group gives you
