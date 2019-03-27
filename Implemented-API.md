@@ -3,9 +3,17 @@ Note:
 
 All endpoints require HTTP Basic Auth except `/api/auth/login/` and `/api/auth/register/` 
 
-`<postid>` is a uuid4 id
+`<postid>` 
+
+for local post: `163974c0-b350-4e9b-a708-b570acee826d`
+
+for foreign post: `http%3A%2F%2F127.0.0.1%3A1234%2Fapi%2Fpost%2F163974c0-b350-4e9b-a708-b570acee826d`
 
 `<authorid>` is a uuid4 id
+
+for local author: `163974c0-b350-4e9b-a708-b570acee826d`
+
+for foreign author: `http%3A%2F%2F127.0.0.1%3A1234%2Fapi%2Fauthor%2F163974c0-b350-4e9b-a708-b570acee826d`
 
 ## Currently implemented:
 
