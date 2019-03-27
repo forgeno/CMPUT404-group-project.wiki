@@ -1,6 +1,6 @@
 # CMPUT404-group-project
 
-### How to run:
+### How to set up for dev:
 
 First time setup: (from root)
 
