@@ -15,6 +15,8 @@ for local author: `163974c0-b350-4e9b-a708-b570acee826d`
 
 for foreign author: `http%3A%2F%2F127.0.0.1%3A1234%2Fapi%2Fauthor%2F163974c0-b350-4e9b-a708-b570acee826d`
 
+Cross server requests that requires the other server to know who is the original author sending the request will also send this extra header: `X-Request-User-ID: https://<host_name>/author/<id>`
+
 ## Currently implemented:
 
 ### end points from [example-article.json](https://github.com/forgeno/CMPUT404-group-project/blob/master/example-article.json)
