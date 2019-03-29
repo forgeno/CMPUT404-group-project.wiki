@@ -28,7 +28,7 @@ Pagination is not supported when getting posts
 
 * GET `/api/posts` (all posts marked as public on the server)
 
-* GET `/posts/<postid>` (access to a single post with id = `<postid>`)
+* GET `/posts/<postid>` (access to a single post with id = `<postid>`, ending with a / will not work)
 
 * GET `/author/posts` (posts that are made by authors the currently authenticated author is following and have read access)
 
