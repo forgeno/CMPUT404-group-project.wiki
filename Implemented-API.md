@@ -1,4 +1,4 @@
-Backend currently hosted on: `http://radiant-savannah-77591.herokuapp.com/`
+Backend currently hosted on: `https://radiant-savannah-77591.herokuapp.com/`
 
 Note:
 
