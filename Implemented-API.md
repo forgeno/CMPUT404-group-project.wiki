@@ -39,6 +39,30 @@ Pagination is not supported when getting posts
 
 * POST `/api/friendrequest` (send a friend request)
 
+* POST `/api/posts/<postid>/comments`
+sample input: the `post` argument will be the source of truth of which post this comment is for
+note: the 
+`
+{
+	"query": "addComment",
+	"post":"http://whereitcamefrom.com/posts/zzzzz",
+	"comment":{
+	    "author":{
+	           # ID of the Author
+                   "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+		   "host":"http://127.0.0.1:5454/",
+		   "displayName":"Greg Johnson",
+		   # url to the authors information
+                   "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+		   # HATEOS url for Github API
+		   "github": "http://github.com/gjohnson"
+	   },
+	   "comment":"Sick Olde English",
+	   "contentType":"text/markdown"
+	}
+}
+`
+
 ### end points local to our server
 
 End point to send a post request to register
