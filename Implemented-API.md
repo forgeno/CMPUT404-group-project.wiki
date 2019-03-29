@@ -6,15 +6,23 @@ Note:
 
 Example `<postid>` 
 
-* for local post: `163974c0-b350-4e9b-a708-b570acee826d`
+* for local post: `dbd86423-91e2-4f25-85b1-30436178504c`
 
-* for foreign post: `http%3A%2F%2F127.0.0.1%3A1234%2Fapi%2Fpost%2F163974c0-b350-4e9b-a708-b570acee826d`
+* eg: `https://radiant-savannah-77591.herokuapp.com/api/posts/dbd86423-91e2-4f25-85b1-30436178504c`
+
+* for foreign post: `https%3A%2F%2Fsleepy-inlet-91763.herokuapp.com%2Fapi%2Fposts%2F52a2d33d-623e-4da1-864d-c7eb116d53fb`
+
+* eg: `https://radiant-savannah-77591.herokuapp.com/api/posts/https%3A%2F%2Fsleepy-inlet-91763.herokuapp.com%2Fapi%2Fposts%2F52a2d33d-623e-4da1-864d-c7eb116d53fb`
 
 Example `<authorid>` 
 
-* for local author: `163974c0-b350-4e9b-a708-b570acee826d`
+* for local author: `54af9670-2868-4c21-a909-ff53417f2385`
 
-* for foreign author: `http%3A%2F%2F127.0.0.1%3A1234%2Fapi%2Fauthor%2F163974c0-b350-4e9b-a708-b570acee826d`
+* eg: `https://radiant-savannah-77591.herokuapp.com/api/author/54af9670-2868-4c21-a909-ff53417f2385`
+
+* for foreign author: `https%3A%2F%2Fsleepy-inlet-91763.herokuapp.com%2Fauthor%2F8e54d03e-3751-496f-b708-f49c693cdb89`
+
+* eg: `https://radiant-savannah-77591.herokuapp.com/api/author/https%3A%2F%2Fsleepy-inlet-91763.herokuapp.com%2Fauthor%2F8e54d03e-3751-496f-b708-f49c693cdb89`
 
 The header below is included in foreign requests to our server to identify what foreign user is requesting for information from us. Our front end server does not require this header.
 
