@@ -27,7 +27,7 @@ The header below is used by the foreign server to identify the user that local s
 
 * GET `/posts/<postid>` (access to a single post with id = `<postid>`)
 
-* GET `/author/posts` (posts that are visible to the currently authenticated user)
+* GET `/author/posts` (posts that are made by authors the currently authenticated author is following and have read access)
 
 * GET `/api/author/<authorid>/friends/` (list of friends of `<authorid>`)
 
