@@ -2,45 +2,47 @@ Backend currently hosted on: `https://radiant-savannah-77591.herokuapp.com/`
 
 Note:
 
-All endpoints require HTTP Basic Auth except `/api/auth/login/` and `/api/auth/register/` 
+* All endpoints require HTTP Basic Auth except `/api/auth/login/` and `/api/auth/register/` 
 
 Example `<postid>` 
 
-for local post: `163974c0-b350-4e9b-a708-b570acee826d`
+* for local post: `163974c0-b350-4e9b-a708-b570acee826d`
 
-for foreign post: `http%3A%2F%2F127.0.0.1%3A1234%2Fapi%2Fpost%2F163974c0-b350-4e9b-a708-b570acee826d`
+* for foreign post: `http%3A%2F%2F127.0.0.1%3A1234%2Fapi%2Fpost%2F163974c0-b350-4e9b-a708-b570acee826d`
 
 Example `<authorid>` 
 
-for local author: `163974c0-b350-4e9b-a708-b570acee826d`
+* for local author: `163974c0-b350-4e9b-a708-b570acee826d`
 
-for foreign author: `http%3A%2F%2F127.0.0.1%3A1234%2Fapi%2Fauthor%2F163974c0-b350-4e9b-a708-b570acee826d`
+* for foreign author: `http%3A%2F%2F127.0.0.1%3A1234%2Fapi%2Fauthor%2F163974c0-b350-4e9b-a708-b570acee826d`
 
-The header below is used by the foreign server to identify the user that local server is sending request for. Front end do not need to send this header since it is only used across other servers
+The header below is included in foreign requests to our server to identify what foreign user is requesting for information from us. Our front end server does not require this header.
 
  `X-Request-User-ID: https://<host_name>/author/<id>`
 
 ## Currently implemented:
 
-### end points from [example-article.json](https://github.com/forgeno/CMPUT404-group-project/blob/master/example-article.json)
+### Endpoints following [example-article.json](https://github.com/forgeno/CMPUT404-group-project/blob/master/example-article.json)
 
 Pagination is not supported when getting posts
 
-* GET `/api/posts` (all posts marked as public on the server)
+1. GET `/api/posts` (all posts marked as public on the server)
 
-* GET `/posts/<postid>` (access to a single post with id = `<postid>`, ending with a / will not work)
+2. GET `/posts/<postid>` (access to a single post with id = `<postid>`, ending with a / will not work)
 
-* GET `/author/posts` (posts that are made by authors the currently authenticated author is following and have read access)
+3. GET `/author/posts` (posts that are made by authors the currently authenticated author is following and have read access)
 
-* GET `/api/author/<authorid>/friends/` (list of friends of `<authorid>`)
+4. GET `/api/author/<authorid>/friends/` (list of friends of `<authorid>`)
 
-* GET `/api/author/<authorid>` (author profile of `<authorid>`, ending with a / will not work)
+5. GET `/api/author/<authorid>` (author profile of `<authorid>`, ending with a / will not work)
 
-* GET `/api/author/<authorid>/posts/` (all posts made by `<authorid>` visible to the currently authenticated user)
+6. GET `/api/author/<authorid>/posts/` (all posts made by `<authorid>` visible to the currently authenticated user)
 
-* POST `/api/friendrequest` (send a friend request, if the "friend" is on a foreign server, the request will be forwarded to the other server to update their server too. [/api/unfollow/](#unfollow_endpoint) has the same idea when unfollowing)
+7. POST `/api/friendrequest` (send a friend request, if the "friend" is on a foreign server, the request will be forwarded to the other server to update their server too. [/api/unfollow/](#unfollow_endpoint) has the same idea when unfollowing)
 
-* POST `/api/posts/<postid>/comments`
+8. POST `/api/unfollow` (Sends an unfollow request to a user.)
+
+9. POST `/api/posts/<postid>/comments`
 
 sample input: 
 
@@ -66,7 +68,25 @@ note: the `post` argument will be the source of truth of which post this comment
 
 ***
 
-### end points local to our server
+### End points Specific to Our Server
+
+1. POST `/api/auth/register/` (Registers a user with our server)
+
+2. POST `/api/auth/login/` (Attempts to login with given payload)
+
+3. POST `/api/categories/` (Returns all unique categories from our server)
+
+4. POST `/api/posts/` (Creates a new post)
+
+5. PUT/DELETE `/api/posts/<postid>` (Updates or deletes an existing post)
+
+6. POST `/api/unfollow/` (Unfollows user A from user B)
+
+7. GET `/api/followers/<authorid>` (Returns list of follows pertaining to authorid)
+
+8. POST `/api/author/<authorid>` (Updates an existing profile's information)
+
+***
 
 End point to send a post request to register
 * `/api/auth/register/` 
@@ -227,7 +247,6 @@ response: 400
 ***
 
 Endpoint for "author" to unfriend "friend", "friend" would still be following "author"
-
 
 * <a name="unfollow_endpoint">`/api/unfollow/` </a>
 
