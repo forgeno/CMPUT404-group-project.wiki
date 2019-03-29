@@ -34,7 +34,7 @@ Pagination is not supported when getting posts
 
 * GET `/api/author/<authorid>/friends/` (list of friends of `<authorid>`)
 
-* GET `/api/author/<authorid>` (author profile of `<authorid>`)
+* GET `/api/author/<authorid>` (author profile of `<authorid>`, ending with a / will not work)
 
 * GET `/api/author/<authorid>/posts/` (all posts made by `<authorid>` visible to the currently authenticated user)
 
