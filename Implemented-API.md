@@ -67,6 +67,8 @@ note: the `post` argument will be the source of truth of which post this comment
 }
 ```
 
+***
+
 ### end points local to our server
 
 End point to send a post request to register
