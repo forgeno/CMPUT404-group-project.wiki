@@ -46,7 +46,7 @@ sample input:
 
 note: the `post` argument will be the source of truth of which post this comment is for
 
-`
+```
 {
 	"query": "addComment",
 	"post":"http://whereitcamefrom.com/posts/zzzzz",
@@ -65,7 +65,7 @@ note: the `post` argument will be the source of truth of which post this comment
 	   "contentType":"text/markdown"
 	}
 }
-`
+```
 
 ### end points local to our server
 
