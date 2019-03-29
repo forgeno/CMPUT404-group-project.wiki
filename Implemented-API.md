@@ -23,6 +23,8 @@ The header below is used by the foreign server to identify the user that local s
 
 ### end points from [example-article.json](https://github.com/forgeno/CMPUT404-group-project/blob/master/example-article.json)
 
+Pagination is not supported when getting posts
+
 * GET `/api/posts` (all posts marked as public on the server)
 
 * GET `/posts/<postid>` (access to a single post with id = `<postid>`)
