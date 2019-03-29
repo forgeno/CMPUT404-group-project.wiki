@@ -40,8 +40,11 @@ Pagination is not supported when getting posts
 * POST `/api/friendrequest` (send a friend request)
 
 * POST `/api/posts/<postid>/comments`
-sample input: the `post` argument will be the source of truth of which post this comment is for
-note: the 
+
+sample input: 
+
+note: the `post` argument will be the source of truth of which post this comment is for
+
 `
 {
 	"query": "addComment",
