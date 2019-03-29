@@ -38,7 +38,7 @@ Pagination is not supported when getting posts
 
 * GET `/api/author/<authorid>/posts/` (all posts made by `<authorid>` visible to the currently authenticated user)
 
-* POST `/api/friendrequest` (send a friend request)
+* POST `/api/friendrequest` (send a friend request, if the "friend" is on a foreign server, the request will be forwarded to the other server to update their server too. [/api/unfollow/](#unfollow_endpoint) has the same idea when unfollowing)
 
 * POST `/api/posts/<postid>/comments`
 
@@ -228,7 +228,8 @@ response: 400
 
 Endpoint for "author" to unfriend "friend", "friend" would still be following "author"
 
-* `/api/unfollow/` 
+
+* <a name="unfollowendpoint">`/api/unfollow/` </a>
 
 note: this api supports cross server unfollowing by forwarding the request to the foreign author's server to update the other server instead of updating locally to avoid inconsistency across servers
 
