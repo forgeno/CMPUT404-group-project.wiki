@@ -228,7 +228,7 @@ response: 400
 
 Endpoint for "author" to unfriend "friend", "friend" would still be following "author"
 
-* `/api/unfollow/`
+* `/api/unfollow/` this api supports cross server unfollowing by forwarding the request to the foreign author's server to update the other server instead of updating locally to avoid inconsistency across servers
 
 request: POST
 
