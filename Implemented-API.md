@@ -50,30 +50,6 @@ Pagination is not supported when getting posts
 
 8. POST `/api/unfollow` (Sends an unfollow request to a user.)
 
-9. POST `/api/posts/<postid>/comments`
-
-sample input: 
-
-note: the `post` argument will be the source of truth of which post this comment is for
-
-```
-{
-	"query": "addComment",
-	"post":"http://whereitcamefrom.com/posts/zzzzz",
-	"comment":{
-	    "author":{
-                   "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-		   "host":"http://127.0.0.1:5454/",
-		   "displayName":"Greg Johnson",
-                   "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-		   "github": "http://github.com/gjohnson"
-	   },
-	   "comment":"Sick Olde English",
-	   "contentType":"text/markdown"
-	}
-}
-```
-
 ***
 
 ### End points Specific to Our Server
