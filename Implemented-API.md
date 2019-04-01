@@ -28,7 +28,7 @@ The header below is included in foreign requests to our server to identify what 
 
  `X-Request-User-ID: https://<host_name>/author/<id>`
 
-additional documentation: [here](https://www.notion.so/michaellinlzc/404-Server-Buddy-ac4150ab611c45c3a9d7841ad8023fbf?fbclid=IwAR33NSeD9lleEY3V71EjQm1aR591H05LsnCR1RqR2yoCGwgptA4h4osx-dI)
+shared documentation for cross server: [here](https://www.notion.so/michaellinlzc/404-Server-Buddy-ac4150ab611c45c3a9d7841ad8023fbf?fbclid=IwAR33NSeD9lleEY3V71EjQm1aR591H05LsnCR1RqR2yoCGwgptA4h4osx-dI)
 
 ## Currently implemented:
 
