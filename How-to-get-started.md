@@ -10,6 +10,8 @@ uncomment the line BACKEND_URL = "http://127.0.0.1:8000/" and
 
 comment out the line BACKEND_URL = "https://radiant-savannah-77591.herokuapp.com/"
 
+also make sure it ends with a /
+
 ```
 virtualenv venv --python=python3
 source venv/bin/activate
