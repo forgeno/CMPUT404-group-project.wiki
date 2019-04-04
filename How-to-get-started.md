@@ -7,10 +7,10 @@ First time setup: (from root)
 ```
 virtualenv venv --python=python3
 source venv/bin/activate
-pip install -r requirements.txt
 cd frontend
 npm install
 cd ../backend
+pip install -r requirements.txt
 ./manage.py migrate
 ``` 
 to install requirements, front end packages 
