@@ -4,7 +4,7 @@ The overall project architecture consists of two parts. The front-end folder is 
 # Deploying Production Ready Code to Front End
 
 1. On heroku, create a new application on the site
-2. ```CD frontend``` (if in root)
+2. ```cd frontend``` (if in root)
 3. Run ```git init``` to initialize the frontend folder as it's own repo for heroku.
 4. In the command line, run ```heroku git:remote -a <application name>``` to have a reference to heroku's git repository
 5. ```NPM install``` locally to prepare package.json for heroku. 
@@ -16,7 +16,7 @@ The overall project architecture consists of two parts. The front-end folder is 
 
 # Deploying Production Ready Code to Back End
 1. Create a new application on Heroku
-2. ```CD backend``` (if in root)
+2. ```cd backend``` (if in root)
 3. Run ```git init``` to initialize the frontend folder as it's own repo for heroku.
 4. In the command line, run ```heroku git:remote -a <application name>``` to have a reference to heroku's git repository
 5. ```git add``` the appropriate files to deploy
