@@ -11,7 +11,7 @@ The overall project architecture consists of two parts. The front-end folder is 
 7. Run git push heroku master 
 8. Verify the push was successful
 
-#Deploying Production Ready Code to Back End
+# Deploying Production Ready Code to Back End
 1. Create a new application on Heroku
 2. CD into backend from root
 3. git init to initialize the backend folder as it's own repo for heroku.
