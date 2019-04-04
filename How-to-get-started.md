@@ -28,7 +28,9 @@ npm run start
 ``` 
 to run front and backend server on seperate terminals if you dont want to run it forever
 
-go to http://127.0.0.1:8000/ for the front end (not the one with port 3000)
+go to http://localhost:3000/ for the frontend (not 127.0.0.1:3000)
+
+go to http://127.0.0.1:8000/admin/ for the backend admin site
 
 shortcut to create a user (not a superuser)
 
