@@ -50,7 +50,9 @@ Pagination is not supported when getting posts
 
 7. POST `/api/friendrequest` (send a friend request, if the "friend" is on a foreign server, the request will be forwarded to the other server to update their server too. [/api/unfollow/](#unfollow_endpoint) has the same idea when unfollowing)
 
-8. POST `/api/unfollow` (Sends an unfollow request to a user.)
+8. POST `/api/unfollow` (Sends an unfollow request to a user)
+
+9. GET `/api/count_friendrequest` (Gets the number of pending friend request for the currently authenticated author)
 
 ***
 
@@ -340,6 +342,23 @@ Response: 400
 {SOME_ERROR_MESSAGE}
 ```
 
+* `/api/count_friendrequest`
 
+Endpoint for getting number of pending friend request for the currently authenticated author, mainly for front end to poll to see if there is a new friend request
+
+request: GET
+
+Response: 200 OK
+
+```
+{
+  "count": 2
+}
+```
+Response: 400 
+
+```
+{SOME_ERROR_MESSAGE}
+```
 
 
