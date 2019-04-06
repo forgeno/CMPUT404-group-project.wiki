@@ -7,7 +7,7 @@ The overall project architecture consists of two parts. The front-end folder is 
 2. ```cd frontend``` (if in root)
 3. Run ```git init``` to initialize the frontend folder as it's own repo for heroku.
 4. In the command line, run ```heroku git:remote -a <application name>``` to have a reference to heroku's git repository
-5. ```NPM install``` locally to prepare package.json for heroku. 
+5. ```npm install``` locally to prepare package.json for heroku. 
 6. ```git status``` to check files to be added. 
 7. ```git add <files>``` to add files to heroku
 8. ```git commit -m "a meaningful message"```
