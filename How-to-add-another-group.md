@@ -6,3 +6,4 @@
 * Prefix: prefix for their endpoint eg: //127.0.0.1:8000/api/post, put "api/" (make sure it ends with a /)
 * Send username: the username the other group gives you
 * Send password: the password the other group gives you
+* Required trailing slash: check if the group's endpoint ends with /
