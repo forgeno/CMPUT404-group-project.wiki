@@ -16,7 +16,7 @@ TODO means we need either screenshots or text explanations added.
 TODO
 
 ##   As an author, posts I create be private to me
-TODO: use private screenshot without listing Michael Lin in there
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/privateToMe.png]]
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/private2.png]]
 
 ##   As an author, posts I create be private to another author
@@ -55,23 +55,25 @@ TODO
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/githubActivity.png]]
 
 ##   As an author, I want to post posts to my "stream"
-TODO
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/stream.png]]
 
 ##   As an author, I want to delete my own posts.
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/deletePost.png]]
 
 ##   As an author, I want to befriend local authors
-TODO
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/friendRequestsWithLocalAndForeign.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/friendsWithLocalAndForeign.png]]
 
 ##   As an author, I want to befriend remote authors
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/diffHostFriendRequest.png]]
-[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/diffHostFriends.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/befriendedRemote.png]]
 
 ##   As an author, I want to feel safe about sharing images and posts with my friends -- images should not publicly accessible without authentication.
 TODO
 
 ##   As an author, I want un-befriend local and remote authors
-TODO
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/friendsWithLocalAndForeign.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/unbefriendLocal.png]]
 
 ##   As an author, I want to be able to use my web-browser to manage my profile
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/author_page.png]]
@@ -79,7 +81,7 @@ TODO
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/editAuthor2.png]]
 
 ##   As an author, I want to be able to use my web-browser to manage/author my posts
-TODO
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/editPost.png]]
 
 ##   As a server admin, I want to be able add, modify, and remove authors.
 TODO
@@ -98,13 +100,14 @@ TODO
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/comments3.png]]
 
 ##   As an author, my server will know about my friends
-
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/friendsWithLocalAndForeign.png]]
 
 ##   As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
-
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/local_author.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/follow_local_author.png]]
 
 ##   As an author, I want to know if I have friend requests.
-TODO
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/friendRequestsWithLocalAndForeign.png]]
 
 ##   As an author I should be able to browse the public posts of everyone
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/publicPosts.png]]
