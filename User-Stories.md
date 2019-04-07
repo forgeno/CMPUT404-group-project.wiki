@@ -1,46 +1,122 @@
 # User Stories
+TODO means we need either screenshots or text explanations added. 
 
-##   As an author I want to make posts.
-
+##  As an author I want to make posts.
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_page1.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/create_post_categories.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/create_post_visibility_settings.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_page2.png]]   
 
 
 ##   As an author, posts I create can link to images.
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_img.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_img2.png]]
+
 ##   As a server admin, images can be hosted on my server.
+TODO
+
 ##   As an author, posts I create be private to me
+TODO: use private screenshot without listing Michael Lin in there
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/private2.png]]
+
 ##   As an author, posts I create be private to another author
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/private1.png]]
+
 ##   As an author, posts I create be private to my friends
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/friends.png]]
+
 ##   As an author, posts I create be private to friends of friends
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/foaf.png]]
+
 ##   As an author, posts I create be private to only friends on my host
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/serveronly.png]]
+
 ##   As an author, posts I create can be public
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/public.png]]
+
 ##   As an author, posts I make can be in simple plain text
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_page2.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_plaintext.png]]
+
 ##   As an author, posts I make can be in markdown (commonMark is good)
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_markdown.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_markdown2.png]]
+
 ##   As an author, I want a consistent identity per server
+TODO
 ##   As a server admin, I want to host multiple authors on my server
+TODO
 ##   As a server admin, I want to share or not share posts with users on other servers.
+TODO
 ##   As a server admin, I want to share or not share images with users on other servers.
+TODO
+
 ##   As an author, I want to pull in my github activity to my "stream"
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/githubActivity.png]]
+
 ##   As an author, I want to post posts to my "stream"
+TODO
+
 ##   As an author, I want to delete my own posts.
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/deletePost.png]]
+
 ##   As an author, I want to befriend local authors
+TODO
+
 ##   As an author, I want to befriend remote authors
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/diffHostFriendRequest.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/diffHostFriends.png]]
+
 ##   As an author, I want to feel safe about sharing images and posts with my friends -- images should not publicly accessible without authentication.
+TODO
+
 ##   As an author, I want un-befriend local and remote authors
+TODO
+
 ##   As an author, I want to be able to use my web-browser to manage my profile
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/author_page.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/editAuthor.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/editAuthor2.png]]
+
 ##   As an author, I want to be able to use my web-browser to manage/author my posts
+TODO
+
 ##   As a server admin, I want to be able add, modify, and remove authors.
+TODO
 ##   As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
+TODO
 ##   As a server admin, I don't want to do heavy setup to get the posts of my author's friends.
+TODO
 ##   As a server admin, I want a restful interface for most operations
+TODO
 ##   As an author, other authors cannot modify my data
+TODO
+
 ##   As an author, I want to comment on posts that I can access
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/comments1.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/comments2.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/comments3.png]]
+
 ##   As an author, my server will know about my friends
+
+
 ##   As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
+
+
 ##   As an author, I want to know if I have friend requests.
+TODO
+
 ##   As an author I should be able to browse the public posts of everyone
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/publicPosts.png]]
+
 ##   As an author I should be able to browse the posts of others depending on my status
 ##   As a server admin, I want to be able to add nodes to share with
 ##   As a server admin, I want to be able to remove nodes and stop sharing with them.
 ##   As a server admin, I can limit nodes connecting to me via authentication.
 ##   As a server admin, node to node connections can be authenticated with HTTP Basic Auth
 ##   As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
+
 ##   As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/unlisted1.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/unlisted2.png]]
+
