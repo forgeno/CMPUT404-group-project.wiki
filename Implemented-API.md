@@ -56,7 +56,7 @@ Pagination is not supported when getting posts
 
 ***
 
-### End points Specific to Our Server
+### Endpoints Specific to Our Server
 
 1. POST `/api/auth/register/` (Registers a user with our server)
 
