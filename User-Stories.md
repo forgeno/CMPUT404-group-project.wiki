@@ -1,5 +1,4 @@
 # User Stories
-TODO means we need either screenshots or text explanations added. 
 
 ##  As an author I want to make posts.
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_page1.png]]
