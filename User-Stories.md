@@ -116,8 +116,16 @@ TODO
 ##   As a server admin, I want to be able to add nodes to share with
 ##   As a server admin, I want to be able to remove nodes and stop sharing with them.
 ##   As a server admin, I can limit nodes connecting to me via authentication.
+
+All endpoints except login and register is protected by basic auth
+
 ##   As a server admin, node to node connections can be authenticated with HTTP Basic Auth
+
+All endpoints except login and register is protected by basic auth
+
 ##   As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
+
+All endpoints except login and register is protected by basic auth
 
 ##   As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/unlisted1.png]]
