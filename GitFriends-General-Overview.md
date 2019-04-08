@@ -32,6 +32,8 @@ On the **Friends** page, you can view your current friends and manage your frien
 
 On the **Public** page, public posts from any authors on your local or foreign server are displayed. To view the profile of an author, click the profile image. To view the contents of a post or leave a comment, click on the post. Posts authored by you may be edited or deleted with the Edit and Delete buttons.
 
+The different kinds of posts can be differentiated by the profile image, blue for local server, red for foreign servers, and the origin icon which displays the host server on mouse hover.
+
 ![GitFriends public page 1](https://raw.githubusercontent.com/forgeno/CMPUT404-group-project/master/screenshots/publicPosts.png)
 
 To log out, click the log out button.
