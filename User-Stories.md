@@ -7,7 +7,6 @@ TODO means we need either screenshots or text explanations added.
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/create_post_visibility_settings.png]]
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_page2.png]]   
 
-
 ##   As an author, posts I create can link to images.
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_img.png]]
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_img2.png]]
@@ -43,7 +42,8 @@ Authors can make a post with an image, and it would be stored in our DB and retr
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_markdown2.png]]
 
 ##   As an author, I want a consistent identity per server
-TODO
+Every author has a unique username and assigned id after registering
+
 ##   As a server admin, I want to host multiple authors on my server
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/multiple_authors_hosted_locally.png]]
 ##   As a server admin, I want to share or not share posts with users on other servers.
@@ -84,7 +84,6 @@ All endpoints for accessing images and posts are protected by basic auth.
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/editPost.png]]
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/modify_author.png]]
 
-
 ##   As a server admin, I want to be able add, modify, and remove authors.
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/add_author_screen.png]]
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/modify_author.png]]
@@ -94,7 +93,9 @@ All endpoints for accessing images and posts are protected by basic auth.
 To finalize user setup, the server admin must check the isValid label in the author profiles
 https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/approve_author.png
 ##   As a server admin, I don't want to do heavy setup to get the posts of my author's friends.
-TODO
+
+There is no setup, everything is done in the api after adding a node
+
 ##   As a server admin, I want a restful interface for most operations
 All operations on endpoints use AJAX and can only be accessed using methods of GET, PUT, POST and DELETE.
 ##   As an author, other authors cannot modify my data
@@ -119,27 +120,25 @@ If the currently logged in author attempts to modify another author's data, a 40
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/publicPosts.png]]
 
 ##   As an author I should be able to browse the posts of others depending on my status
-
-TODO
+If you are logged in, you can browse posts in Stream page and public page
 
 ##   As a server admin, I want to be able to add nodes to share with
-[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/connecting_to_foreign_server.png]]
-TODO
+[click for details](https://github.com/forgeno/CMPUT404-group-project/wiki/How-to-establish-connections-to-other-servers)
 
 ##   As a server admin, I want to be able to remove nodes and stop sharing with them.
-As an admin, you can go into the server users model and manually delete server objects.
+As an admin, you can go into the users model and manually delete related user object, the server user object linked will be deleted automatically.
 
 ##   As a server admin, I can limit nodes connecting to me via authentication.
 
-All endpoints except login and register is protected by basic auth
+All endpoints except login and register is protected by HTTP Basic Auth
 
 ##   As a server admin, node to node connections can be authenticated with HTTP Basic Auth
 
-All endpoints except login and register is protected by basic auth
+All endpoints except login and register is protected by HTTP Basic Auth
 
 ##   As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
 
-All endpoints except login and register is protected by basic auth
+All endpoints except login and register is protected by HTTP Basic Auth
 
 ##   As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/unlisted1.png]]
