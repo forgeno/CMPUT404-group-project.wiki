@@ -8,6 +8,10 @@ On the **Profile** page, you can view and edit your information as well as view 
 
 ![GitFriends profile page 3](https://raw.githubusercontent.com/forgeno/CMPUT404-group-project/master/screenshots/follow_local_author.png)
 
+![GitFriends profile page 4](https://raw.githubusercontent.com/forgeno/CMPUT404-group-project/master/screenshots/posts_in_profile.png)
+
+![GitFriends profile page 5](https://raw.githubusercontent.com/forgeno/CMPUT404-group-project/master/screenshots/posts_in_profile.png)
+
 # The Stream Page
 
 On the **Stream** page, posts created by you and authors you follow are displayed. Activities from GitHub users you follow are also displayed. To view the profile of an author, click the profile image. To view the contents of a post or leave a comment, click on the post. Posts authored by you may be edited or deleted with the Edit and Delete buttons.
