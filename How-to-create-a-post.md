@@ -18,6 +18,7 @@ In the next window, fill out the **content** field and click the **Confirm** but
 ![GitFriends creating a plaintext post 4](https://raw.githubusercontent.com/forgeno/CMPUT404-group-project/master/screenshots/creating_post_page2.png)
 
 When you view your post in the Stream page, your content will be displayed.
+
 ![GitFriends creating a plaintext post 5](https://raw.githubusercontent.com/forgeno/CMPUT404-group-project/master/screenshots/creating_post_plaintext.png)
 
 ## Markdown posts
