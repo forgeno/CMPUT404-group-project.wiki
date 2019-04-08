@@ -82,9 +82,11 @@ TODO
 
 ##   As an author, I want to be able to use my web-browser to manage/author my posts
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/editPost.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/modify_author.png]]
+
 
 ##   As a server admin, I want to be able add, modify, and remove authors.
-TODO
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/add_author_screen.png]]
 ##   As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
 TODO
 ##   As a server admin, I don't want to do heavy setup to get the posts of my author's friends.
