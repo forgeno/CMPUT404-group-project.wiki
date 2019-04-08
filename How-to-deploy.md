@@ -20,7 +20,8 @@ The overall project architecture consists of two parts. The front-end folder is 
 3. Run ```git init``` to initialize the frontend folder as it's own repo for heroku.
 4. In the command line, run ```heroku git:remote -a <application name>``` to have a reference to heroku's git repository
 5. ```git add``` the appropriate files to deploy
-6. ```git commit -m "meaningful message``` to make changes to the repo locally
-7. ```git push heroku master``` to push the code
-8. After the push is complete, run ```heroku run -a app python manage.py migrate```
-8. run ```heroku run -a app python manage.py createsuperuser```
+6. In ```settings.py```, modify ```ALLOWED_HOSTS``` to be the host name and change ```BACKEND_URL = the full host name```
+7. ```git commit -m "meaningful message``` to make changes to the repo locally
+8. ```git push heroku master``` to push the code
+9. After the push is complete, run ```heroku run -a app python manage.py migrate```
+9. run ```heroku run -a app python manage.py createsuperuser```
