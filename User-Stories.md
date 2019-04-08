@@ -45,6 +45,7 @@ Every author has a unique username and assigned id after registering
 
 ##   As a server admin, I want to host multiple authors on my server
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/multiple_authors_hosted_locally.png]]
+
 ##   As a server admin, I want to share or not share posts with users on other servers.
 When a foreign node is added, our local posts will appear on their feeds. When the foreign node is removed, the posts will stop appearing.
 ##   As a server admin, I want to share or not share images with users on other servers.
@@ -90,7 +91,8 @@ All endpoints for accessing images and posts are protected by basic auth.
 
 ##   As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
 To finalize user setup, the server admin must check the isValid label in the author profiles
-https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/approve_author.png
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/approve_author.png]]
+
 ##   As a server admin, I don't want to do heavy setup to get the posts of my author's friends.
 
 There is no setup, everything is done in the api after adding a node
