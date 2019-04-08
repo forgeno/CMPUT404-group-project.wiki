@@ -10,7 +10,7 @@ On the **Profile** page, you can view and edit your information as well as view 
 
 ![GitFriends profile page 4](https://raw.githubusercontent.com/forgeno/CMPUT404-group-project/master/screenshots/posts_in_profile.png)
 
-![GitFriends profile page 5](https://raw.githubusercontent.com/forgeno/CMPUT404-group-project/master/screenshots/posts_in_profile.png)
+![GitFriends profile page 5](https://raw.githubusercontent.com/forgeno/CMPUT404-group-project/master/screenshots/friends_in_profile.png)
 
 # The Stream Page
 
