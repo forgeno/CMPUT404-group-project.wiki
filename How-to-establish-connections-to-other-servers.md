@@ -9,6 +9,6 @@
 * Prefix: prefix for their endpoint eg: http://127.0.0.1:8000/api/post, put "api/" as the prefix, "http://127.0.0.1:8000/" as the host (make sure it ends with a /)
 * Send username: the username the other server gives you
 * Send password: the password the other server gives you
-* Required trailing slash: check if the server's endpoint ends with /
+* Required trailing slash: select if the server's endpoint ends with /
 
 ![GitFriends connecting to foreign server](https://raw.githubusercontent.com/forgeno/CMPUT404-group-project/master/screenshots/connecting_to_foreign_server.png)
