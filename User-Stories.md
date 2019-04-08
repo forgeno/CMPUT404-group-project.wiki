@@ -45,7 +45,7 @@ TODO
 ##   As an author, I want a consistent identity per server
 TODO
 ##   As a server admin, I want to host multiple authors on my server
-TODO
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/multiple_authors_hosted_locally.png]]
 ##   As a server admin, I want to share or not share posts with users on other servers.
 TODO
 ##   As a server admin, I want to share or not share images with users on other servers.
@@ -88,13 +88,14 @@ TODO
 ##   As a server admin, I want to be able add, modify, and remove authors.
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/add_author_screen.png]]
 ##   As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
-TODO
+To finalize user setup, the server admin must check the isValid label in the author profiles
+https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/approve_author.png
 ##   As a server admin, I don't want to do heavy setup to get the posts of my author's friends.
 TODO
 ##   As a server admin, I want a restful interface for most operations
-TODO
+All operations on endpoints use AJAX and can only be accessed using methods of GET, PUT, POST and DELETE.
 ##   As an author, other authors cannot modify my data
-TODO
+If the currently logged in author attempts to modify another author's data, a 403 status will be returned
 
 ##   As an author, I want to comment on posts that I can access
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/comments1.png]]
@@ -119,11 +120,11 @@ TODO
 TODO
 
 ##   As a server admin, I want to be able to add nodes to share with
-
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/connecting_to_foreign_server.png]]
 TODO
 
 ##   As a server admin, I want to be able to remove nodes and stop sharing with them.
-
+As an admin, you can go into the server users model and manually delete server objects.
 TODO
 
 ##   As a server admin, I can limit nodes connecting to me via authentication.
