@@ -13,7 +13,7 @@ TODO means we need either screenshots or text explanations added.
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/creating_post_img2.png]]
 
 ##   As a server admin, images can be hosted on my server.
-TODO
+Authors can make a post with an image, and it would be stored in our DB and retrieved from a GET request.
 
 ##   As an author, posts I create be private to me
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/privateToMe.png]]
@@ -47,9 +47,9 @@ TODO
 ##   As a server admin, I want to host multiple authors on my server
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/multiple_authors_hosted_locally.png]]
 ##   As a server admin, I want to share or not share posts with users on other servers.
-TODO
+When a foreign node is added, our local posts will appear on their feeds. When the foreign node is removed, the posts will stop appearing.
 ##   As a server admin, I want to share or not share images with users on other servers.
-TODO
+When a foreign node is added, our local posts with images will appear on their feeds. When the foreign node is removed, the posts with images will stop appearing.
 
 ##   As an author, I want to pull in my github activity to my "stream"
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/githubActivity.png]]
@@ -69,7 +69,7 @@ TODO
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/befriendedRemote.png]]
 
 ##   As an author, I want to feel safe about sharing images and posts with my friends -- images should not publicly accessible without authentication.
-TODO
+All endpoints for accessing images and posts are protected by basic auth.
 
 ##   As an author, I want un-befriend local and remote authors
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/friendsWithLocalAndForeign.png]]
@@ -128,7 +128,6 @@ TODO
 
 ##   As a server admin, I want to be able to remove nodes and stop sharing with them.
 As an admin, you can go into the server users model and manually delete server objects.
-TODO
 
 ##   As a server admin, I can limit nodes connecting to me via authentication.
 
