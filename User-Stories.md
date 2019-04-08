@@ -113,8 +113,17 @@ TODO
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/publicPosts.png]]
 
 ##   As an author I should be able to browse the posts of others depending on my status
+
+TODO
+
 ##   As a server admin, I want to be able to add nodes to share with
+
+TODO
+
 ##   As a server admin, I want to be able to remove nodes and stop sharing with them.
+
+TODO
+
 ##   As a server admin, I can limit nodes connecting to me via authentication.
 
 All endpoints except login and register is protected by basic auth
