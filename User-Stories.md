@@ -87,6 +87,9 @@ TODO
 
 ##   As a server admin, I want to be able add, modify, and remove authors.
 [[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/add_author_screen.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/modify_author.png]]
+[[https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/delete_author.png]]
+
 ##   As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
 To finalize user setup, the server admin must check the isValid label in the author profiles
 https://github.com/forgeno/CMPUT404-group-project/blob/master/screenshots/approve_author.png
